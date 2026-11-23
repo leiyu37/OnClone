@@ -1,0 +1,14 @@
+ON03	xxx/twelve/Unknown_DF845-001R0001_1.fq.gz	xxx/twelve/Unknown_DF845-001R0001_2.fq.gz
+ON04	xxx/twelve/Unknown_DF845-001R0002_1.fq.gz	xxx/twelve/Unknown_DF845-001R0002_2.fq.gz
+ON05	xxx/twelve/Unknown_DF845-001R0003_1.fq.gz	xxx/twelve/Unknown_DF845-001R0003_2.fq.gz
+ON06	xxx/twelve/Unknown_DF845-001R0004_1.fq.gz	xxx/twelve/Unknown_DF845-001R0004_2.fq.gz
+ON07	xxx/twelve/Unknown_DF845-001R0005_1.fq.gz	xxx/twelve/Unknown_DF845-001R0005_2.fq.gz
+ON08	xxx/twelve/Unknown_DF845-001R0006_1.fq.gz	xxx/twelve/Unknown_DF845-001R0006_2.fq.gz
+ON09	xxx/twelve/Unknown_DF845-001R0007_1.fq.gz	xxx/twelve/Unknown_DF845-001R0007_2.fq.gz
+ON10	xxx/twelve/Unknown_DF845-001R0008_1.fq.gz	xxx/twelve/Unknown_DF845-001R0008_2.fq.gz
+ON11	xxx/twelve/Unknown_DF845-001R0009_1.fq.gz	xxx/twelve/Unknown_DF845-001R0009_2.fq.gz
+ON12	xxx/twelve/Unknown_DF845-001R0010_1.fq.gz	xxx/twelve/Unknown_DF845-001R0010_2.fq.gz
+ON13	xxx/twelve/Unknown_DF845-001R0011_1.fq.gz	xxx/twelve/Unknown_DF845-001R0011_2.fq.gz
+ON14	xxx/twelve/Unknown_DF845-001R0012_1.fq.gz	xxx/twelve/Unknown_DF845-001R0012_2.fq.gz
+ON01	xxx/two/rawdata/Unknown_DC631-002R0001_1.fq.gz	xxx/two/rawdata/Unknown_DC631-002R0001_2.fq.gz
+ON02	xxx/two/rawdata/Unknown_DC631-002R0002_1.fq.gz	xxx/two/rawdata/Unknown_DC631-002R0002_2.fq.gz
